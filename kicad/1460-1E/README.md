@@ -13,6 +13,7 @@ board is used with a 1400-1 (down) or 1400-2 (up) processor card.
 | File | Description |
 |------|-------------|
 | `1460-1E.kicad_pro` / `.kicad_sch` / `.kicad_pcb` | KiCad 6 project, schematic and board |
+| `1460-1E.kicad_wks` | Drawing sheet (title block with author, copyright and license) |
 | `1460-1E.pdf` | Schematic, plotted from the current design |
 | `production/gerber.zip` | Gerber and Excellon drill files |
 | `production/bom.csv` | Bill of materials |

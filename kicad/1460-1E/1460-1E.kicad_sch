@@ -4,6 +4,15 @@
 
   (paper "USLedger")
 
+  (title_block
+    (title "1460-1E 128+384K Memory Expansion")
+    (date "2023-06-23")
+    (company "EFormance Engineering")
+    (comment 1 "Author: Perry Harrington")
+    (comment 2 "Copyright (C) 2023 Perry Harrington (EFormance Engineering)")
+    (comment 3 "License: GPL-2.0-only (see LICENSE)")
+  )
+
   (lib_symbols
     (symbol "74xx:74HC14" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
       (property "Reference" "U" (id 0) (at 0 1.27 0)
