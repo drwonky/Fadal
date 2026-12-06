@@ -1,9 +1,9 @@
 # 1460-1E — Fadal 128+384K Memory Expansion
 
 KiCad design (schematic and PCB) for the 1460-1E 128+384K memory expansion
-board for Fadal CNC controls. It replaces the 1460-0 and 1460-1 rev B boards.
+board for Fadal CNC controls. It replaces the 1460-0 and 1460-1 boards.
 The board carries an AS6C4008 512K×8 SRAM backed by a lithium AA cell and a
-1 F supercapacitor, with 74LS244 bus buffers. A DIP switch selects whether the
+1F supercapacitor, with 74LS244 bus buffers. A DIP switch selects whether the
 board is used with a 1400-1 (down) or 1400-2 (up) processor card.
 
 ![1460-1E 3D render](1460-1E_angle.jpg)
